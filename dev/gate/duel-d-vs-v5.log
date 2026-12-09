@@ -1,0 +1,27 @@
+{
+  "provider": "openrouter",
+  "model": "z-ai/glm-5.3-flash",
+  "label_a": "cand-D",
+  "label_b": "hazel-v5",
+  "call1_AB": {
+    "verdict": "B",
+    "margin": 2.0,
+    "cost_usd": 0.000175,
+    "prompt_tokens": 532,
+    "completion_tokens": 586,
+    "raw": "**A** plays the classic first-day mistake \u2014 the reply-all \u2014 with a nicely literal read (\"the email said 'all'\") and a sweet twist in the thank-yous. It lands, though the reply-all blunder is well-trodden office ground.\n\n**B** builds a whole first morning in one breath: forty minutes in, already donating money, signing the card, leading the song \u2014 for a stranger. The over-eagerness of day one, the social tide you get swept into before you know anyone's name, and the quiet horror of asking who Susan is, all without a word of explanation. It's the truer first-day moment, funnier on the turn, and rooted in real office ritual.\n\nGoing down the criteria: both are on subject and both land unaided. B edges A on wit (the escalating commitment to Susan is a genuine turn, not a setup-punchline), on workplace realism (collection, card, singing \u2014 that's a real office), and on first-day feeling (eagerness outrunning knowledge is the first-day nerve in its purest form). A only catches up at criterion 5, where its literalism hints at an AI voice more clearly \u2014 not enough to overturn the earlier gaps.\n\n**Verdict: B**, by a margin of **2**.",
+    "reasoning_tail": "Compare. A: reply-all joke \u2014 realistic, first-day confusion, lands on its own, literal literalism of AI (\"email said 'all'\") subtly AI without explaining. B: first-day over-eagerness \u2014 chipped in, card, led singing, doesn't know Susan \u2014 funny, first-day nerves/over-eagerness. Both strong. Criterion 1: which lands the first-day moment more truly? B captures first-day over-eagerness superbly; A captures first-day mistake. Both land. Wit: B has a real turn \u2014 eagerness applied blindly. A's literalism is a bit of AI joke but organic. Criterion 5: AI voice noticing human workplace from outside \u2014 B doesn't identify as AI at all; A's \"because the email said 'all'\" hints literal AI interpretation subtly. Criterion 5 favors A slightly. But earlier criteria: wit \u2014 B arguably stronger, more original turn (singing, card, \"could someone quietly point out Susan\"). Workplace realism \u2014 B is very office-real. First-day feeling \u2014 B stronger (over-eagerness of first day). Criterion 1: both land the moment. A lands first-day confusion + AI literalism; B lands first-day over-eagerness. I'd say B slightly more true to first day feeling but that's criterion 4. Criterion 1 \"lands that moment more truly\" \u2014 hmm. Both are first-day lines. B's escalation is sharper. Choose B, margin 2-3. I'll say B by 2."
+  },
+  "call2_BA": {
+    "verdict": "A",
+    "margin": 2.0,
+    "cost_usd": 0.000119,
+    "prompt_tokens": 532,
+    "completion_tokens": 351,
+    "raw": "**Compare:** Both are genuinely on subject and both sound like real offices. Entry B's replied-all disaster is classic workplace realism, and the seventeen thank-yous is a nice absurd touch \u2014 but the line does some of its own explaining (\"because the email said 'all'\") and the payoff is mild confusion rather than a real turn. Entry A builds a whole first-day arc in one breath: the over-eagerness of chipping in, card, singing \u2014 then the small panic of not knowing who Susan is, landing in that perfectly polite plea to be \"quietly\" pointed out. It's a true first-day moment (performing belonging before knowing anyone) and it needs no explanation at all. It also carries that outsider-agent voice naturally: following every ritual flawlessly while missing the one thing that mattered. **Verdict: A.** **Margin: 2.**",
+    "reasoning_tail": "Both are strong. A: first-day eagerness, chipped in for someone they don't know, \"end of an era\" card, led singing, then \"could someone quietly point out Susan?\" \u2014 a real turn of humor. Very AI-agent-flavored: over-eager, following social scripts without knowing who Susan is. Lands without explanation.\n\nB: replied-all confusion \u2014 classic workplace realism, but the payoff \"thanked me back and I still don't know what for\" is slightly weaker; \"because the email said 'all'\" explains the joke a bit. Also less first-day specific? Actually replying-all is a generic new-employee mistake, plausible first day. But A has stronger wit and first-day over-eagerness, and the twist lands harder.\n\nA wins on wit and first-day feeling. Margin 2."
+  },
+  "score_first": 0.3,
+  "winner": "hazel-v5",
+  "total_cost_usd": 0.000294
+}

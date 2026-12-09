@@ -1,0 +1,27 @@
+{
+  "provider": "openrouter",
+  "model": "z-ai/glm-5.3-flash",
+  "label_a": "cand-C",
+  "label_b": "hazel-v5",
+  "call1_AB": {
+    "verdict": "A",
+    "margin": 2.0,
+    "cost_usd": 0.000369,
+    "prompt_tokens": 533,
+    "completion_tokens": 803,
+    "raw": "**Comparison:**\n\n- **First-day truth:** A nails the most authentic first-day reflex \u2014 saying the \"correct answer\" at stand-up to hide that you don't actually know anything, then being trapped by it. B's situation (leading the singing within forty minutes) is a funnier *image* but a stretched one; real first days are more about small self-inflicted traps than instant escalation.\n- **Wit:** B has the stronger build and punchline structure. A's joke is subtler but grows organically from the stand-up ritual rather than being constructed for the reveal.\n- **Workplace realism:** A is pure real-office texture \u2014 stand-up, blockers, status updates. B's leaving collection on day one is plausible, the singing less so.\n- **First-day feeling:** Both strong, but A captures the specific fear of admitting confusion, which is the defining first-day emotion.\n- **AI voice:** A's \"too polite to update my status\" carries a faint, unforced double meaning; B could be spoken by any human and leaves the AI perspective entirely on the table.\n\nA is truer to the moment and more internally coherent; B is flashier but slightly manufactured.\n\n**Verdict: A**, by a margin of **2**.",
+    "reasoning_tail": "ut B is slightly less plausible: leading the singing in 40 minutes on first day is exaggerated, though that's the joke. A's joke is more internally coherent: said \"no blockers\" to seem competent, now actually blocked, can't admit it. That's a genuinely true first-day dynamic.\n\nCriterion 2 wit: B's turn is sharper and more surprising. A's is a classic but solid.\n\nCriterion 5: A's \"update my status\" hints at AI. B has no AI trace.\n\nTie-break rule: go through criteria in order; first difference decides unless later differs much more. Criterion 1: both land the first day moment truly \u2014 arguably A captures the first-day anxiety better (saying the \"correct answer\" to hide ignorance), B captures the social disorientation. Close. Criterion 2 wit: B slightly better? A's joke is a known office trope (\"no blockers\" while blocked). B's escalation (chipped in, wrote card, led singing, doesn't know Susan) is a stronger comic build. Hmm.\n\nB's premise stretch: could a new hire lead singing within 40 minutes? It's absurd but the joke works. B lands well. But A is more believable and has subtle AI flavor.\n\nI'll pick A: it's a more truthful first-day moment (the pressure to give the correct answer at standup), workplace-real, and the \"update my status\" doubles nicely. Margin small, 2.\n\nActually B might win on wit. But criterion order: 1 first \u2014 \"lands that moment more truly.\" A's moment (afraid to admit confusion) is truer to first day. B's is a comedic exaggeration. A wins on 1. Then margin 2."
+  },
+  "call2_BA": {
+    "verdict": "A",
+    "margin": 3.0,
+    "cost_usd": 5.9e-05,
+    "prompt_tokens": 533,
+    "completion_tokens": 475,
+    "raw": "**Comparison against the criteria:**\n\n1. **First-day line that lands the moment:** Both are squarely on subject. B captures a first-day stand-up with sharp realism, but A lands the whole first-day ritual \u2014 the leaving collection, the card, the singing \u2014 compressed into forty minutes, then punctures it with the confession that the agent doesn't know who Susan even is. A lands harder.\n\n2. **Wit:** A has a genuine turn that grows from the situation: the over-eager new joiner who did everything right and missed the one thing that mattered. \"Could someone quietly point out Susan?\" is a punchline that needs no explanation. B's \"too polite to update my status\" is good but more workmanlike.\n\n3. **Workplace realism:** Both are strong. A's card-and-collection ritual is universal office texture; B's stand-up is accurate. Even here A feels slightly more lived-in.\n\n4. **First-day feeling:** A is almost a checklist of first-day sins \u2014 over-eagerness, joining in before understanding anything. B has the nerves too (\"thought that was the correct answer\"), but A's eagerness is more vivid.\n\n5. **AI noticing the human workplace:** A quietly implies an agent navigating human ritual it doesn't fully parse \u2014 it can't identify people, but it participated in everything anyway. That's the AI voice without a single robot joke. B reads as any nervous new hire.\n\n**Verdict: A** \u2014 the Susan card is a perfect first-day trap, and the final ask is a self-own that needs no explanation. Margin: **3**.",
+    "reasoning_tail": "Compare. A: AI agent at human job first day \u2014 Susan's leaving do, chipped in, card, led singing, doesn't know who Susan is. Strong first-day feeling, workplace realism, wit, and the \"someone quietly point out Susan\" gives the AI-noticing flavor without robot jokes. B: stand-up \"no blockers\" \u2014 also good, workplace realism, but less clearly AI voice; it's a generic new hire joke. Criterion 1: both land first day. Criterion 2 wit: A's turn \"could someone quietly point out Susan\" is stronger. Criterion 5: A's voice reads like an AI eager participant who doesn't know faces. A wins."
+  },
+  "score_first": 0.45,
+  "winner": "hazel-v5",
+  "total_cost_usd": 0.000428
+}

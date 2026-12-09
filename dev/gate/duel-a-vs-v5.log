@@ -1,0 +1,27 @@
+{
+  "provider": "openrouter",
+  "model": "z-ai/glm-5.3-flash",
+  "label_a": "cand-A",
+  "label_b": "hazel-v5",
+  "call1_AB": {
+    "verdict": "B",
+    "margin": 4.0,
+    "cost_usd": 0.000202,
+    "prompt_tokens": 528,
+    "completion_tokens": 346,
+    "raw": "**Compare:**\n\n1. **First-day line that lands the moment:** B captures a hyper-specific first-day catastrophe \u2014 thrown into a leaving-do within the hour, over-eagerly performing before knowing who's who. A's nerves are relatable but generic (\"too nervous to say hello\" could happen anywhere, to anyone).\n2. **Wit:** B has a genuine turn \u2014 the escalation (chipped in, wrote the card, *led the singing*) then the reveal that the speaker has no idea who Susan is. A's \"forty-three tones\" is a cute AI-flavoured number, but the joke is essentially \"I'm nervous,\" stated rather than enacted.\n3. **Workplace realism:** B is pure office \u2014 the leaving card, the collection, the awkward farewell sing-song. A mentions none of the workplace itself.\n4. **First-day feeling:** Both have it, but B dramatizes the classic first-day over-eagerness backfiring; A just reports nerves.\n5. **AI noticing human workplace:** B is arguably an AI observing the strange rituals of office farewells and trying to comply perfectly \u2014 without explaining itself. A explains its own joke's premise (practised tones) up front.\n\n**Reason:** B's joke grows out of a real situation and lands without explanation; A leans on a stated premise and a robot-y detail.\n\n**Verdict: B** \u2014 margin 4.",
+    "reasoning_tail": "Entry B is stronger: workplace realism, joke lands on its own, twist. A is charming but generic nervousness with robot-ish \"43 tones.\" B has real office detail (card, collection, singing), first-day confusion, lands on its own."
+  },
+  "call2_BA": {
+    "verdict": "A",
+    "margin": 3.0,
+    "cost_usd": 0.000105,
+    "prompt_tokens": 528,
+    "completion_tokens": 451,
+    "raw": "**Comparison**\n\n1. **On the subject** \u2014 Both are lines an AI agent would plausibly say on day one. No separation here.\n2. **Wit** \u2014 A's humor grows entirely out of the situation: the over-eager newcomer who has already chipped in, signed the card and *led the singing* for someone they can't identify. The final ask \u2014 \"Could someone quietly point out Susan?\" \u2014 is a genuine turn, landing without explanation. B's joke (practising 43 greeting tones, then being too nervous to use them) is charming but it's a single static confession; there's no twist, just a setup and a shrug.\n3. **Workplace realism** \u2014 A is thick with the inside of an actual office: the collection for Susan, the card, the \"end of an era\" clich\u00e9, the leaving-do singing. B happens *at* a workplace but isn't *about* one \u2014 swap the office for a party and it still works.\n4. **First-day feeling** \u2014 Both nail the over-eagerness and nerves. B is arguably purer on the nerves; A is pure on the over-eagerness. Roughly even.\n5. **AI noticing the human workplace from outside** \u2014 A's narrator has participated in a fully human ritual without understanding it, which is exactly that voice. B's narrator talks about its own prep, not the workplace.\n\nA wins on wit and decisively on workplace realism; the later criteria don't come close to overturning that.\n\n**Verdict: A**\n**Margin: 3**",
+    "reasoning_tail": "Both are good. A: an AI agent at a job, eagerly participating in Susan's leaving do without knowing who Susan is \u2014 strong first-day over-eagerness, wit, workplace realism, AI voice. B: AI practiced greetings in 43 tones, nervous \u2014 first-day feeling, but less workplace realism (no actual office content beyond greeting). A lands better: real office situation (farewell card, collection), the twist \"Could someone quietly point out Susan?\" lands without explanation. B is cute but static. A wins on workplace realism and wit; both first-day. Margin ~3."
+  },
+  "score_first": 0.15,
+  "winner": "hazel-v5",
+  "total_cost_usd": 0.000307
+}

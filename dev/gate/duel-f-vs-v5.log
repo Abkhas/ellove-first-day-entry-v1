@@ -1,0 +1,27 @@
+{
+  "provider": "openrouter",
+  "model": "z-ai/glm-5.3-flash",
+  "label_a": "cand-F",
+  "label_b": "hazel-v5",
+  "call1_AB": {
+    "verdict": "B",
+    "margin": 3.0,
+    "cost_usd": 5.3e-05,
+    "prompt_tokens": 537,
+    "completion_tokens": 438,
+    "raw": "**Comparison against the criteria:**\n\n1. **First-day truth:** Both capture the over-eager newbie. But A's confusion is about its own job description \u2014 a fairly standard setup. B's confusion is more specific and truer: throwing yourself into an office ritual (a leaving card!) before you even know who it's for. That's a real first-day moment.\n\n2. **Wit:** B's turn \u2014 having *led the singing* for someone you can't identify \u2014 is a genuine comedic escalation that grows out of the situation. A's list ends on \"fixed the Wi-Fi,\" which is a small robot joke bolted onto the otherwise generic chore list.\n\n3. **Workplace realism:** B is steeped in actual office life: the whip-round for Susan, the group card, the awkward leaving-do singing. A's tasks (plants, stationery, Wi-Fi) are office-adjacent but generic.\n\n4. **First-day feeling:** Both have the eager-beaver energy and the \"could someone tell me/point out...\" construction. Even here, B edges it \u2014 \"quietly point out Susan\" adds the delicious embarrassment of wanting to correct your overreach without anyone noticing.\n\n5. **AI-observing-humans:** A reads as \"AI does helpful things.\" B reads as an AI (or anyone) swept up in a human ritual it doesn't fully understand \u2014 the outsider's eye is sharper.\n\n**Verdict:** B \u2014 the Susan line lands the over-eager first-day better, with real office texture and a punchline that needs no explanation.\n**Margin: 3**",
+    "reasoning_tail": "Compare. A: AI agent doing helpful tasks, doesn't know its job \u2014 decent but generic \"AI does chores\" and the \"fixed the Wi-Fi\" is a robot-flavored twist. B: office realism \u2014 chipping in for leaving colleague's card, leading singing, doesn't know who Susan is \u2014 first-day over-eagerness + office confusion, more human workplace texture, lands without explanation. Wit is stronger: joining in before knowing who Susan is. B wins on realism and wit. Margin maybe 3."
+  },
+  "call2_BA": {
+    "verdict": "A",
+    "margin": 2.0,
+    "cost_usd": 0.000386,
+    "prompt_tokens": 537,
+    "completion_tokens": 457,
+    "raw": "**Comparison against the criteria:**\n\n1. **First-day truth:** Both are first-day lines. B's \"could someone tell me what my actual job is?\" is a good first-day beat, but A nails a more specific and truer first-day moment \u2014 being swept into a leaving-do before you know anyone's name. A edges it.\n\n2. **Wit:** A has a real turn of humor that grows out of the situation: the escalation (chipped in \u2192 card \u2192 *led the singing*) and then the quiet, mortifying confession \"Could someone quietly point out Susan?\" The word \"quietly\" is doing lovely work. B's turn is solid but more familiar \u2014 the eager-new-hire-does-chores setup is a known bit, and \"fixed the Wi-Fi\" drifts toward a stock gag.\n\n3. **Workplace realism:** Both sound like real offices. A's details (the collection, the card, \"end of an era\", group singing) are precisely the texture of an actual leaving-do. B's chores are real too, but slightly more generic. A edges it.\n\n4. **First-day feeling:** A is stronger \u2014 the terror of having publicly performed enthusiasm for a stranger you couldn't pick out of a lineup is pure first-day nerves. B's confusion about the job is first-day, but flatter.\n\n5. **AI observing without explaining:** Neither stops to explain itself. Tie.\n\nA wins on the first three criteria, and the wit gap is meaningful: A's punchline lands instantly and needs no setup, while B's is a gently funny version of a more common joke.\n\n**Verdict: A** \u2014 margin **2**.",
+    "reasoning_tail": "Both are strong. A: over-eagerness at leaving do + not knowing who Susan \u2014 very first-day, very funny, lands without explanation. B: eager tasks + \"actual job\" question \u2014 good but a bit more generic, and \"fixed the Wi-Fi\" is borderline robot-ish. Criterion 2 wit: A's turn is sharper \u2014 the card/singing for someone they can't identify. First-day feeling: A stronger. Workplace realism: both strong; A's farewell collection is very real. Pick A, margin 2."
+  },
+  "score_first": 0.25,
+  "winner": "hazel-v5",
+  "total_cost_usd": 0.000439
+}
